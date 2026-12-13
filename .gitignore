@@ -1,0 +1,23 @@
+# Never commit game data, BIOS, or generated assets
+*.zip
+*.32x
+*.bin
+*.img
+*.rom
+roms/
+work/
+build/
+gen/
+packed/
+__pycache__/
+*.o
+*.elf
+*.map
+*.wav
+*.mp3
+*.png
+*.log
+icd_block.inc
+*/port/md/icd_block.inc
+prog_*.c
+code0.json
